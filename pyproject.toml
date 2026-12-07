@@ -1,0 +1,17 @@
+[project]
+name = "decline-curve-arps"
+version = "0.1.0"
+description = "Arps decline-curve demo"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy",
+  "pandas",
+  "scipy",
+  "matplotlib",
+  "scikit-learn",
+  "statsmodels",
+  "pyyaml",
+]
+
+[tool.uv]
+package = false

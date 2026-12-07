@@ -1,0 +1,15 @@
+demo:
+  name: decline-curve-arps
+  title: Decline Curve Analysis (Arps)
+
+paths:
+  data: data/nd_well_sample.csv
+  images: images
+
+run:
+  dpi: 140
+  min_months: 36
+  n_qi_months: 5
+  multi_well_count: 4
+  arima_order: [1, 1, 1]
+  arima_holdout_max: 12

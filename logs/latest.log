@@ -1,0 +1,26 @@
+# demo: /Volumes/gitty-up/transfer/ipynb_processed/demos/geoscience/decline-curve-arps
+# config: /Volumes/gitty-up/transfer/ipynb_processed/demos/geoscience/decline-curve-arps/config.yaml
+# cmd: /Volumes/gitty-up/transfer/ipynb_processed/.venv/bin/python /Volumes/gitty-up/transfer/ipynb_processed/demos/geoscience/decline-curve-arps/demo.py --config /Volumes/gitty-up/transfer/ipynb_processed/demos/geoscience/decline-curve-arps/config.yaml
+# started: 2026-12-07T21:32:27.620966+00:00
+========================================================================
+config: /Volumes/gitty-up/transfer/ipynb_processed/demos/geoscience/decline-curve-arps/config.yaml
+loaded 1,032 rows, 8 wells from nd_well_sample.csv
+primary well API_WELLNO=33025021720000, months=129, oil=115,832 bbl
+exponential : qi=58.96, di=0.0003918
+hyperbolic  : qi=83.68, b=2, di=0.00248
+harmonic    : qi=70.33, di=0.0009045
+              RMSE    MAE       SSE
+model                              
+Exponential  6.710  4.234  5808.247
+Hyperbolic   4.826  2.850  3003.891
+Harmonic     5.488  3.279  3885.613
+wrote /Volumes/gitty-up/transfer/ipynb_processed/demos/geoscience/decline-curve-arps/images/hero.png
+wrote /Volumes/gitty-up/transfer/ipynb_processed/demos/geoscience/decline-curve-arps/images/arps_single_well.png
+wrote /Volumes/gitty-up/transfer/ipynb_processed/demos/geoscience/decline-curve-arps/images/arps_multi_well.png
+wrote /Volumes/gitty-up/transfer/ipynb_processed/demos/geoscience/decline-curve-arps/images/arima_holdout.png
+ARIMA holdout MAE: 45.1 bbl
+
+Done.
+log: /Volumes/gitty-up/transfer/ipynb_processed/demos/geoscience/decline-curve-arps/logs/latest.log
+
+----- exit 0 in 1.81s -----
